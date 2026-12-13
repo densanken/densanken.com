@@ -218,7 +218,7 @@ importers:
         version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.2)(typescript@6.0.3)
       '@chromatic-com/playwright':
         specifier: ^1.0.0
-        version: 1.1.0(@playwright/test@1.65.2)
+        version: 1.1.1(@playwright/test@1.65.2)
       '@eslint/js':
         specifier: ^10.0.0
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
@@ -239,7 +239,7 @@ importers:
         version: 8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       chromatic:
         specifier: ^18.0.0
-        version: 18.18.1(@chromatic-com/playwright@1.1.0(@playwright/test@1.65.2))
+        version: 18.18.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.65.2))
       eslint:
         specifier: ^10.0.0
         version: 10.16.0(jiti@2.7.0)
@@ -634,15 +634,12 @@ packages:
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
     engines: {node: '>=18'}
 
-  '@chromatic-com/playwright@1.1.0':
-    resolution: {integrity: sha512-J+4bY1z6o/gxApBDKZbEFKqYsCdl4SsD/0LRSrI70+FhEg3o7nua/25pmVm5QTxsdnhh+uTjpjYUU0SGl8ocSg==}
+  '@chromatic-com/playwright@1.1.1':
+    resolution: {integrity: sha512-3vrIifTxDNYIaf1ds+/5Ec+/7JfcAxVZM+CAkxoQ1OY7vfFWOClT3DOIxejcsnx5QNuVtR3tZSwcEDgGrGRQhQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       '@playwright/test': ^1.0.0
-
-  '@chromaui/rrweb-snapshot@2.0.0-alpha.19-noAbsolute':
-    resolution: {integrity: sha512-FTsZCNv4dBR8q4UcazvxRw721r6xtsRKkC6Xo8NiEXDekA/JbVDHuWkPxxM0IvyX9Vo/yhCsYviXFrUqqeOaVQ==}
 
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
@@ -3121,6 +3118,9 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
+  rrweb-snapshot@2.2.2:
+    resolution: {integrity: sha512-/0w4Xzd/Tw5a80dmEmv8/YkFitJYoMOnbtmt0jCAEdZ1w0nDSw5hvf59E/oDLy+z+x+vCcT0ibI+IYWeuCHegQ==}
+
   s.color@0.0.15:
     resolution: {integrity: sha512-AUNrbEUHeKY8XsYr/DYpl+qk5+aM+DChopnWOPEzn8YKzOhv4l2zH6LzZms3tOZP3wwdOyc0RmTciyi46HLIuA==}
 
@@ -4128,14 +4128,10 @@ snapshots:
     dependencies:
       fontkitten: 1.0.3
 
-  '@chromatic-com/playwright@1.1.0(@playwright/test@1.65.2)':
+  '@chromatic-com/playwright@1.1.1(@playwright/test@1.65.2)':
     dependencies:
-      '@chromaui/rrweb-snapshot': 2.0.0-alpha.19-noAbsolute
       '@playwright/test': 1.65.2
-
-  '@chromaui/rrweb-snapshot@2.0.0-alpha.19-noAbsolute':
-    dependencies:
-      postcss: 8.5.34
+      rrweb-snapshot: 2.2.2
 
   '@clack/core@1.6.0':
     dependencies:
@@ -5226,11 +5222,11 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  chromatic@18.18.1(@chromatic-com/playwright@1.1.0(@playwright/test@1.65.2)):
+  chromatic@18.18.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.65.2)):
     dependencies:
       semver: 7.8.6
     optionalDependencies:
-      '@chromatic-com/playwright': 1.1.0(@playwright/test@1.65.2)
+      '@chromatic-com/playwright': 1.1.1(@playwright/test@1.65.2)
 
   ci-info@4.5.0: {}
 
@@ -6609,6 +6605,10 @@ snapshots:
       '@rolldown/binding-wasm32-wasi': 1.4.0
       '@rolldown/binding-win32-arm64-msvc': 1.4.0
       '@rolldown/binding-win32-x64-msvc': 1.4.0
+
+  rrweb-snapshot@2.2.2:
+    dependencies:
+      postcss: 8.5.34
 
   s.color@0.0.15: {}
 
