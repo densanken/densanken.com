@@ -239,7 +239,7 @@ importers:
         version: 8.75.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       chromatic:
         specifier: ^18.0.0
-        version: 18.18.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0))
+        version: 18.19.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0))
       eslint:
         specifier: ^10.0.0
         version: 10.16.0(jiti@2.7.0)
@@ -1715,8 +1715,8 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
-  chromatic@18.18.1:
-    resolution: {integrity: sha512-9ZWOFZS9+09ZRRVPJjUZMYczK8ca+XZQgPqmE9vGSteg1O4nGmrYM3GAw5KrLYEqR3dYvG0UjdbNL7p8Xma61Q==}
+  chromatic@18.19.1:
+    resolution: {integrity: sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -5131,7 +5131,7 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  chromatic@18.18.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0)):
+  chromatic@18.19.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0)):
     dependencies:
       semver: 7.8.6
     optionalDependencies:
