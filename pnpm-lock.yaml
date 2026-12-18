@@ -218,7 +218,7 @@ importers:
         version: 0.9.12(prettier-plugin-astro@0.14.1)(prettier@3.10.3)(typescript@6.0.3)
       '@chromatic-com/playwright':
         specifier: ^1.0.0
-        version: 1.1.1(@playwright/test@1.66.0)
+        version: 1.1.2(@playwright/test@1.66.0)
       '@eslint/js':
         specifier: ^10.0.0
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
@@ -239,7 +239,7 @@ importers:
         version: 8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       chromatic:
         specifier: ^18.0.0
-        version: 18.19.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0))
+        version: 18.19.1(@chromatic-com/playwright@1.1.2(@playwright/test@1.66.0))
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)
@@ -634,8 +634,8 @@ packages:
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
     engines: {node: '>=18'}
 
-  '@chromatic-com/playwright@1.1.1':
-    resolution: {integrity: sha512-3vrIifTxDNYIaf1ds+/5Ec+/7JfcAxVZM+CAkxoQ1OY7vfFWOClT3DOIxejcsnx5QNuVtR3tZSwcEDgGrGRQhQ==}
+  '@chromatic-com/playwright@1.1.2':
+    resolution: {integrity: sha512-T66/sq29NlC6DdDSNwdwJEo1Kaf2iZOXummZ5edGKsdcelS2O646Yt9y4oecdoRgfhNIeXcszjkwbEXTnaDi7g==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -3994,7 +3994,7 @@ snapshots:
     dependencies:
       fontkitten: 1.0.3
 
-  '@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0)':
+  '@chromatic-com/playwright@1.1.2(@playwright/test@1.66.0)':
     dependencies:
       '@playwright/test': 1.66.0
       rrweb-snapshot: 2.2.2
@@ -5022,11 +5022,11 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  chromatic@18.19.1(@chromatic-com/playwright@1.1.1(@playwright/test@1.66.0)):
+  chromatic@18.19.1(@chromatic-com/playwright@1.1.2(@playwright/test@1.66.0)):
     dependencies:
       semver: 7.8.6
     optionalDependencies:
-      '@chromatic-com/playwright': 1.1.1(@playwright/test@1.66.0)
+      '@chromatic-com/playwright': 1.1.2(@playwright/test@1.66.0)
 
   ci-info@4.5.0: {}
 
