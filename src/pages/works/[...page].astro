@@ -21,26 +21,22 @@ const { page } = Astro.props;
 
 <WorksLayout title="作品一覧" description="CCSで制作された作品の一覧です。">
   <div class="my-6 grid grid-cols-[repeat(auto-fit,85px)] justify-start gap-2">
-    {
-      sortedUniqueYears.map((year) => (
-        <a
-          href={`/works/${year}`}
-          class="flex w-full items-center justify-center rounded-full bg-violet-600 py-2 text-base text-white shadow-md hover:bg-violet-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2"
-        >
-          {year}年
-        </a>
-      ))
-    }
-    {
-      nullYearsCount > 0 && (
-        <a
-          href={`/works/others`}
-          class="flex w-full items-center justify-center rounded-full bg-violet-600 py-2 text-base text-white shadow-md hover:bg-violet-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2"
-        >
-          その他
-        </a>
-      )
-    }
+    {sortedUniqueYears.map((year) => (
+      <a
+        href={`/works/${year}`}
+        class="flex w-full items-center justify-center rounded-full bg-violet-600 py-2 text-base text-white shadow-md hover:bg-violet-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2"
+      >
+        {year}年
+      </a>
+    ))}
+    {nullYearsCount > 0 && (
+      <a
+        href={`/works/others`}
+        class="flex w-full items-center justify-center rounded-full bg-violet-600 py-2 text-base text-white shadow-md hover:bg-violet-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-600 focus-visible:ring-offset-2"
+      >
+        その他
+      </a>
+    )}
   </div>
   <WorksGrid games={page.data} isDisplayYear={true} />
   <Pagination page={page} />
