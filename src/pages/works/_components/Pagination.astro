@@ -15,11 +15,9 @@ const hasPrev = page.currentPage !== 1 && !!page.url.prev;
 const hasNext = page.currentPage !== page.lastPage && !!page.url.next;
 ---
 
-{
-  page.lastPage > 1 && (
-    <>
-      <PaginationMobile page={page} hasPrev={hasPrev} hasNext={hasNext} />
-      <PaginationDesktop page={page} paginationSlots={paginationSlots} hasPrev={hasPrev} hasNext={hasNext} />
-    </>
-  )
-}
+{page.lastPage > 1 && (
+  <>
+    <PaginationMobile page={page} hasPrev={hasPrev} hasNext={hasNext} />
+    <PaginationDesktop page={page} paginationSlots={paginationSlots} hasPrev={hasPrev} hasNext={hasNext} />
+  </>
+)}

@@ -20,8 +20,10 @@ const GOOGLE_ANALYTICS_ID = import.meta.env.GOOGLE_ANALYTICS_ID;
     <meta charset="UTF-8" />
     <meta
       name="description"
-      content={description ??
-        "千葉大学電子計算機研究会（CCS）は、プログラム・DTM・グラフィックなど、コンピュータに関連した創作活動を行うサークルです。"}
+      content={
+        description ??
+        "千葉大学電子計算機研究会（CCS）は、プログラム・DTM・グラフィックなど、コンピュータに関連した創作活動を行うサークルです。"
+      }
     />
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" href="/favicon.ico" />
@@ -29,11 +31,9 @@ const GOOGLE_ANALYTICS_ID = import.meta.env.GOOGLE_ANALYTICS_ID;
     <title>{title} - 千葉大学電子計算機研究会（CCS）</title>
 
     <!-- Google tag (gtag.js) -->
-    {
-      GOOGLE_ANALYTICS_ID && (
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ANALYTICS_ID}`} is:inline />
-      )
-    }
+    {GOOGLE_ANALYTICS_ID && (
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ANALYTICS_ID}`} is:inline />
+    )}
     <script define:vars={{ GOOGLE_ANALYTICS_ID }} is:inline>
       if (GOOGLE_ANALYTICS_ID) {
         window.dataLayer = window.dataLayer || [];

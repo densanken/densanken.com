@@ -12,5 +12,7 @@ const { games, isDisplayYear } = Astro.props;
 ---
 
 <div class="my-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-  {games.map((game) => <GameCard gameData={game} isDisplayYear={isDisplayYear} />)}
+  {games.map((game) => (
+    <GameCard gameData={game} isDisplayYear={isDisplayYear} />
+  ))}
 </div>

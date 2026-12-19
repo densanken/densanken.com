@@ -16,7 +16,7 @@ const { href, external, class: className } = Astro.props;
     className,
   ]}
   href={href}
-  {...external && { target: "_blank", rel: "noopener noreferrer" }}
+  {...(external && { target: "_blank", rel: "noopener noreferrer" })}
 >
   <slot />
 </a>
